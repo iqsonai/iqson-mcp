@@ -1,6 +1,6 @@
 {
   "name": "iqson-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "mcpName": "io.github.iqsonai/iqson-mcp",
   "description": "MCP server for IQ Son: ask IQ Son models, hand a coding task to the IQ Son Coder agent, make images and check your wallet from Claude, Cursor, Windsurf, VS Code and any other MCP client.",
   "license": "MIT",

@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://iqson.ai"><img src="https://iqson.ai/icon.png" alt="IQ Son" width="96" height="96"></a>
+</p>
+
 # IQ Son MCP server
 
 Use [IQ Son](https://iqson.ai) from any MCP client: Claude Desktop, Claude Code, Cursor, Windsurf, VS Code, Zed and

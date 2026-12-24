@@ -9,7 +9,7 @@ import os from "node:os";
 import path from "node:path";
 import readline from "node:readline";
 
-const VERSION = "1.0.1";
+const VERSION = "1.0.2";
 const BASE = (process.env.IQSON_API_BASE || "https://iqson.ai/api/v1").replace(/\/+$/, "");
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const ASK_TIMEOUT_MS = 180_000;
