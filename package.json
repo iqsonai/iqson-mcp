@@ -1,18 +1,49 @@
 {
   "name": "iqson-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "mcpName": "io.github.iqsonai/iqson-mcp",
   "description": "MCP server for IQ Son: ask IQ Son models, hand a coding task to the IQ Son Coder agent, make images and check your wallet from Claude, Cursor, Windsurf, VS Code and any other MCP client.",
   "license": "MIT",
   "author": "IQ Son (https://iqson.ai)",
   "homepage": "https://iqson.ai/developer",
-  "repository": { "type": "git", "url": "git+https://github.com/iqsonai/iqson-mcp.git" },
-  "bugs": { "url": "https://github.com/iqsonai/iqson-mcp/issues" },
-  "keywords": ["mcp", "mcp-server", "model-context-protocol", "iqson", "ai", "coding-agent", "llm", "claude", "cursor"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iqsonai/iqson-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iqsonai/iqson-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "iqson",
+    "ai",
+    "coding-agent",
+    "llm",
+    "claude",
+    "cursor"
+  ],
   "type": "module",
-  "bin": { "iqson-mcp": "./index.js" },
-  "files": ["index.js", "README.md", "LICENSE"],
-  "engines": { "node": ">=18.17" },
-  "publishConfig": { "access": "public" },
-  "scripts": { "test": "node --test test/server.test.mjs" },
-  "dependencies": { "iqson-coder": "^1.0.7" }
+  "bin": {
+    "iqson-mcp": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test test/server.test.mjs"
+  },
+  "dependencies": {
+    "iqson-coder": "^1.0.7"
+  }
 }
