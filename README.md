@@ -8,6 +8,10 @@ Use [IQ Son](https://iqson.ai) from any MCP client: Claude Desktop, Claude Code,
 others. Your assistant can ask an IQ Son model for a second opinion, hand a whole coding task to the IQ Son Coder
 agent, make an image, and check your wallet.
 
+[![iqsonai/iqson-mcp MCP server](https://glama.ai/mcp/servers/iqsonai/iqson-mcp/badges/score.svg)](https://glama.ai/mcp/servers/iqsonai/iqson-mcp)
+
+On the [Glama listing](https://glama.ai/mcp/servers/iqsonai/iqson-mcp) you can browse the tools, see the quality score and try the server online before installing it.
+
 ## Tools
 
 | Tool | What it does |
