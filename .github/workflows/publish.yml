@@ -25,7 +25,7 @@ jobs:
         id: check
         run: |
           VERSION=$(node -p "require('./package.json').version")
-          if npm view "iqson-mcp@$VERSION" version >/dev/null 2>&1; then
+          if [ -n "$(npm view "iqson-mcp@$VERSION" version 2>/dev/null)" ]; then
             echo "published=true" >> "$GITHUB_OUTPUT"
           else
             echo "published=false" >> "$GITHUB_OUTPUT"
